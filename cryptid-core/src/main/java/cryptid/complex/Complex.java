@@ -2,6 +2,7 @@ package cryptid.complex;
 
 import java.math.BigDecimal;
 import java.math.BigInteger;
+import java.math.RoundingMode;
 import java.util.Objects;
 
 /**
@@ -261,8 +262,8 @@ public final class Complex {
         );
 
         return new Complex(
-                realNum.divide(denom, BigDecimal.ROUND_FLOOR).toBigInteger(),
-                imaginaryNum.divide(denom, BigDecimal.ROUND_FLOOR).toBigInteger()
+                realNum.divide(denom, RoundingMode.FLOOR).toBigInteger(),
+                imaginaryNum.divide(denom, RoundingMode.FLOOR).toBigInteger()
         );
     }
 

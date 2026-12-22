@@ -43,7 +43,7 @@ public class BonehFranklinIbeInitializer implements IbeInitializer {
         // Select a random n_q-bit Solinas prime q
         Optional<BigInteger> qOptional = primeFactory.generate(securityLevel.getqLength(), PRIME_GENERATION_ATTEMPTS);
 
-        if (!qOptional.isPresent()) {
+        if (qOptional.isEmpty()) {
             throw new SetupException("Could not generate Solinas prime!");
         }
 
@@ -67,7 +67,7 @@ public class BonehFranklinIbeInitializer implements IbeInitializer {
         do {
             Optional<AffinePoint> pointOpt = pointGenerationStrategy.generate(POINT_GENERATION_ATTEMPTS);
 
-            if (!pointOpt.isPresent()) {
+            if (pointOpt.isEmpty()) {
                 throw new SetupException("Could not generate random point!");
             }
 
