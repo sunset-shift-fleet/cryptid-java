@@ -33,11 +33,11 @@
 		<project.build.outputEncoding>UTF-8</project.build.outputEncoding>
 
         <!-- DEPENDENCY versions -->
-        <groovy.version>3.0.19</groovy.version>
+        <groovy.version>2.4.11</groovy.version>
         <javax-activation.version>1.1.1</javax-activation.version>
         <jaxb.version>2.3.9</jaxb.version>
         <picocli.version>3.3.0</picocli.version>
-        <spock-core.version>2.3-groovy-3.0</spock-core.version>
+        <spock-core.version>1.1-groovy-2.4</spock-core.version>
 
         <!-- PLUGIN versions -->
         <maven-assembly-plugin.version>3.1.0</maven-assembly-plugin.version>
@@ -45,10 +45,10 @@
         <maven-javadoc-plugin.version>3.0.1</maven-javadoc-plugin.version>
         <maven-project-info-reports-plugin.version>2.7</maven-project-info-reports-plugin.version>
         <maven-site-plugin.version>3.3</maven-site-plugin.version>
-        <maven-surefire-plugin.version>3.2.5</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>2.21.0</maven-surefire-plugin.version>
 
         <coveralls-maven-plugin.version>4.3.0</coveralls-maven-plugin.version>
-        <gmavenplus-plugin.version>1.13.1</gmavenplus-plugin.version>
+        <gmavenplus-plugin.version>1.6</gmavenplus-plugin.version>
         <go-offline-maven-plugin.version>1.1.0</go-offline-maven-plugin.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
     </properties>
@@ -92,7 +92,7 @@
         </dependency>
         <dependency>
             <groupId>org.codehaus.groovy</groupId>
-            <artifactId>groovy</artifactId>
+            <artifactId>groovy-all</artifactId>
             <version>${groovy.version}</version>
             <scope>test</scope>
         </dependency>

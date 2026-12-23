@@ -22,13 +22,6 @@
 					<configuration>
 						<argLine>${jacocoAgent}</argLine>
 						<useFile>false</useFile>
-						<!-- Report Spock feature/iteration display names as test case names, as Spock 1 / JUnit 4 did
-						     (the phrased method name would prefix iterations with the unrolled feature name) -->
-						<statelessTestsetReporter implementation="org.apache.maven.plugin.surefire.extensions.junit5.JUnit5Xml30StatelessReporter">
-							<disable>false</disable>
-							<version>3.0</version>
-							<usePhrasedTestCaseMethodName>false</usePhrasedTestCaseMethodName>
-						</statelessTestsetReporter>
 						<includes>
 							<include>**/*Spec.java</include>
 						</includes>
